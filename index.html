@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sunrise Cafe — Fuel Your Morning. Own Your Day. Premium coffee and bold flavors that ignite your energy.">
+    <title>Sunrise Cafe — Fuel Your Morning. Own Your Day.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Particle Canvas -->
+    <canvas id="particles"></canvas>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">☀ SUNRISE<span>CAFE</span></a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#why-us">Why Us</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="antigravity-btn" id="antigravityBtn" title="Activate Antigravity!">🚀 ANTIGRAVITY</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-glow"></div>
+        <div class="hero-content">
+            <p class="hero-tag reveal-element">☕ PREMIUM COFFEE EXPERIENCE</p>
+            <h1 class="hero-title reveal-element">
+                <span class="line1">Fuel Your Morning.</span>
+                <span class="line2">Own Your <span class="accent-text">Day.</span></span>
+            </h1>
+            <p class="hero-desc reveal-element">Bold roasts. Fearless flavors. Sunrise Cafe is not just coffee — it's a statement.</p>
+            <div class="hero-buttons reveal-element">
+                <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                <a href="#contact" class="btn btn-outline">Find Us</a>
+            </div>
+        </div>
+        <div class="floating-cup" id="floatingCup">
+            <div class="cup-body">
+                <div class="cup-steam">
+                    <span></span><span></span><span></span>
+                </div>
+                ☕
+            </div>
+        </div>
+        <div class="scroll-indicator reveal-element">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag reveal-element">OUR STORY</p>
+                <h2 class="section-title reveal-element">About <span class="accent-text">Sunrise Cafe</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text reveal-element">
+                    <p class="about-lead">We don't just serve coffee. We <strong>ignite mornings</strong>.</p>
+                    <p>Born from a passion for bold flavors and relentless energy, Sunrise Cafe was built for those who refuse to settle. Every cup is crafted with precision — sourced from the world's finest beans, roasted to perfection, and served with unapologetic confidence.</p>
+                    <p>From our signature dark roasts to our handcrafted seasonal specials, everything we do is designed to fuel driven people who demand more from their morning.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="12">0</span><span class="stat-suffix">+</span>
+                            <span class="stat-label">Years of Excellence</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="50000">0</span><span class="stat-suffix">+</span>
+                            <span class="stat-label">Cups Served Daily</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="15">0</span><span class="stat-suffix"></span>
+                            <span class="stat-label">Global Bean Origins</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image reveal-element">
+                    <div class="glass-card about-card">
+                        <div class="about-img-placeholder">
+                            <span>☕</span>
+                            <p>Crafted with Passion</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="section menu-section" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag reveal-element">OUR SPECIALTIES</p>
+                <h2 class="section-title reveal-element">Featured <span class="accent-text">Menu</span></h2>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-card glass-card reveal-element" data-tilt>
+                    <div class="menu-card-icon">🔥</div>
+                    <h3>Inferno Espresso</h3>
+                    <p>Triple-shot dark roast with a smoky finish. Not for the faint-hearted.</p>
+                    <div class="menu-card-footer">
+                        <span class="price">$5.99</span>
+                        <span class="tag hot">BESTSELLER</span>
+                    </div>
+                </div>
+                <div class="menu-card glass-card reveal-element" data-tilt>
+                    <div class="menu-card-icon">🌅</div>
+                    <h3>Golden Sunrise Latte</h3>
+                    <p>Turmeric-infused latte with oat milk and a hint of vanilla warmth.</p>
+                    <div class="menu-card-footer">
+                        <span class="price">$6.49</span>
+                        <span class="tag new">NEW</span>
+                    </div>
+                </div>
+                <div class="menu-card glass-card reveal-element" data-tilt>
+                    <div class="menu-card-icon">❄️</div>
+                    <h3>Midnight Cold Brew</h3>
+                    <p>24-hour steeped cold brew — dark, bold, and dangerously smooth.</p>
+                    <div class="menu-card-footer">
+                        <span class="price">$5.49</span>
+                        <span class="tag">POPULAR</span>
+                    </div>
+                </div>
+                <div class="menu-card glass-card reveal-element" data-tilt>
+                    <div class="menu-card-icon">🍫</div>
+                    <h3>Volcanic Mocha</h3>
+                    <p>Rich Belgian chocolate meets fierce espresso in an explosive blend.</p>
+                    <div class="menu-card-footer">
+                        <span class="price">$6.99</span>
+                        <span class="tag hot">🔥 HOT</span>
+                    </div>
+                </div>
+                <div class="menu-card glass-card reveal-element" data-tilt>
+                    <div class="menu-card-icon">🍵</div>
+                    <h3>Zen Matcha Fusion</h3>
+                    <p>Ceremonial grade matcha blended with coconut cream. Calm meets power.</p>
+                    <div class="menu-card-footer">
+                        <span class="price">$6.29</span>
+                        <span class="tag new">NEW</span>
+                    </div>
+                </div>
+                <div class="menu-card glass-card reveal-element" data-tilt>
+                    <div class="menu-card-icon">🥐</div>
+                    <h3>Power Breakfast Bowl</h3>
+                    <p>Acai, granola, fresh berries, and honey drizzle. Fuel for champions.</p>
+                    <div class="menu-card-footer">
+                        <span class="price">$8.99</span>
+                        <span class="tag">POPULAR</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section why-us" id="why-us">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag reveal-element">THE DIFFERENCE</p>
+                <h2 class="section-title reveal-element">Why Choose <span class="accent-text">Sunrise</span></h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card reveal-element">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Unmatched Quality</h3>
+                    <p>Single-origin beans, hand-picked and roasted in small batches for peak flavor intensity.</p>
+                </div>
+                <div class="feature-card reveal-element">
+                    <div class="feature-icon">🏆</div>
+                    <h3>Award-Winning Baristas</h3>
+                    <p>Our team has won 23 national championships. Every cup is crafted by the best in the game.</p>
+                </div>
+                <div class="feature-card reveal-element">
+                    <div class="feature-icon">🌍</div>
+                    <h3>Ethically Sourced</h3>
+                    <p>Direct trade with farmers across 15 countries. Fair prices, sustainable practices, zero compromise.</p>
+                </div>
+                <div class="feature-card reveal-element">
+                    <div class="feature-icon">🔬</div>
+                    <h3>Precision Brewing</h3>
+                    <p>Temperature-controlled, timed to the second. Science meets art in every single pour.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag reveal-element">WHAT THEY SAY</p>
+                <h2 class="section-title reveal-element">Customer <span class="accent-text">Reviews</span></h2>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card glass-card reveal-element">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Sunrise Cafe changed my entire morning routine. The Inferno Espresso is liquid fire — in the best way possible. I'm never going back."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">A</div>
+                        <div>
+                            <strong>Alex Chen</strong>
+                            <span>Startup Founder</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card glass-card reveal-element">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"The atmosphere is electric. The coffee is transcendent. And the Golden Sunrise Latte? Absolute game-changer. 10/10."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">S</div>
+                        <div>
+                            <strong>Sarah Williams</strong>
+                            <span>Creative Director</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card glass-card reveal-element">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"I've traveled the world for coffee and Sunrise Cafe stands with the best. The precision, the passion — you can taste the dedication."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">M</div>
+                        <div>
+                            <strong>Marcus Rivera</strong>
+                            <span>Food Critic</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag reveal-element">GET IN TOUCH</p>
+                <h2 class="section-title reveal-element">Find <span class="accent-text">Us</span></h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info reveal-element">
+                    <div class="contact-item glass-card">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <strong>Location</strong>
+                            <p>42 Ember Street, Downtown District</p>
+                        </div>
+                    </div>
+                    <div class="contact-item glass-card">
+                        <span class="contact-icon">📞</span>
+                        <div>
+                            <strong>Phone</strong>
+                            <p>+1 (555) 0199</p>
+                        </div>
+                    </div>
+                    <div class="contact-item glass-card">
+                        <span class="contact-icon">🕐</span>
+                        <div>
+                            <strong>Hours</strong>
+                            <p>Mon-Fri: 6AM - 10PM<br>Weekends: 7AM - 11PM</p>
+                        </div>
+                    </div>
+                    <div class="contact-item glass-card">
+                        <span class="contact-icon">✉️</span>
+                        <div>
+                            <strong>Email</strong>
+                            <p>hello@sunrisecafe.com</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form glass-card reveal-element" id="contactForm">
+                    <h3>Send a Message</h3>
+                    <div class="form-group">
+                        <input type="text" id="formName" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="formEmail" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="formMessage" rows="4" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Send Message 🚀</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">☀ SUNRISE<span>CAFE</span></a>
+                    <p>Fuel Your Morning. Own Your Day.<br>Premium coffee for those who demand greatness.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#about">About Us</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#why-us">Why Us</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Twitter / X">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="YouTube">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sunrise Cafe. All Rights Reserved. | Crafted with 🔥 and ☕</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
